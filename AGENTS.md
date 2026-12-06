@@ -50,6 +50,7 @@ Before calling a change done, both of these must pass (CI runs them too):
 
 - Conventional Commits: `<type>(<scope>): <subject>`, imperative, lowercase, no trailing period.
 - User-facing changes get a `CHANGELOG.md` entry (Keep a Changelog) in the same commit.
+- This repo is public and pushed directly, with no scrubbed mirror. Commit messages, PR titles and descriptions, branch names and CHANGELOG lines describe the change in this repo's own terms. Never name another project, a person, a machine path or a private repo, even to explain where an idea or a pinned version came from: GitHub keeps a commit message and a PR's edit history after a fix, so removing one means rebuilding the repo.
 
 ## Codex only
 
